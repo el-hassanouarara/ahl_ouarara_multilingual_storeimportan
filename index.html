@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="المتجر الإلكتروني لتعاونية أهل وارارا ببلفاع">
+    <title>تعاونية أهل وارارا | المتجر الإلكتروني</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="top"><a href="tel:+212697663753">☎ 0697663753</a><a href="https://wa.me/212697663753">واتساب</a><a
+            href="mailto:cooperativeahlouarara2022@gmail.com">✉ cooperativeahlouarara2022@gmail.com</a><a
+            href="https://web.facebook.com/cooperativeahlouarara2022" target="_blank">فيسبوك</a></div>
+    <header>
+        <div class="logo">🌱</div>
+        <div class="identity">
+            <h1 data-t="brand">تعاونية أهل وارارا</h1><b>Coopérative Ahl Ouarara</b>
+            <p data-t="tagline">منتجات فلاحية متنوعة بعناية وإنتاج طبيعي</p>
+        </div>
+        <div class="tools"><select id="language" aria-label="Language">
+                <option value="ar">العربية</option>
+                <option value="fr">Français</option>
+                <option value="en">English</option>
+                <option value="de">Deutsch</option>
+                <option value="es">Español</option>
+            </select><a class="cartjump" href="#cart">🛒 <span data-t="cart">السلة</span> <b id="count">0</b></a></div>
+    </header>
+    <nav><a href="#home" data-t="home">الرئيسية</a><a href="#products" data-t="products">منتجاتنا</a><a href="#videos"
+            data-t="videos">الفيديوهات</a><a href="#location" data-t="location">موقعنا</a><a href="#contact"
+            data-t="contact">اتصل بنا</a></nav>
+    <main>
+        <section class="hero" id="home">
+            <div><small data-t="welcome">مرحبا بكم في متجرنا الإلكتروني</small>
+                <h2 data-t="hero">منتجات فلاحية متنوعة<br>بعناية وإنتاج طبيعي</h2>
+                <p data-t="heroText">اكتشفوا منتجات تعاونية أهل وارارا واطلبوها بسهولة عبر المتجر أو واتساب.</p><a
+                    class="btn yellow" href="#products" data-t="shop">تسوق الآن</a>
+            </div>
+            <div class="hero-highlights" aria-label="مميزات التعاونية">
+                <span>🌿 إنتاج طبيعي</span>
+                <span>🐓 دواجن وأرانب</span>
+                <span>🌱 أعلاف وشتلات</span>
+            </div>
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1800&amp;q=88"
+                alt="حقول طبيعية خضراء وتربة فلاحية خصبة" width="1800" height="900" fetchpriority="high"
+                decoding="async">
+        </section>
+        <section class="section" id="products">
+            <h2 data-t="ourProducts">منتجاتنا وخدماتنا</h2>
+            <p class="intro" data-t="intro">اختاروا المنتج والكمية وأضيفوه إلى سلة المشتريات</p>
+            <div class="grid">
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=480&q=65"
+                        alt="دجاج">
+                    <div><label data-t="poultryCat">الدواجن</label>
+                        <h3 data-t="poultry">الدجاج خليط السلالات</h3>
+                        <p data-t="poultryDesc">دجاج من خليط سلالات متنوعة. يختلف الثمن حسب العمر والجنس والسلالة.</p>
+                        <strong data-t="poultryPrice">من 15 إلى 150 درهم</strong><small data-t="poultryNote">حسب العمر
+                            والجنس والسلالة.</small><input class="qty" type="number" min="1" value="1"
+                            aria-label="quantity"><button class="add" data-id="poultry" data-name="الدجاج خليط السلالات"
+                            data-price="15 إلى 150 درهم" data-t="add">أضف إلى السلة</button>
+                    </div>
+                </article>
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=480&q=65"
+                        alt="أرانب">
+                    <div><label data-t="rabbitCat">الأرانب</label>
+                        <h3 data-t="rabbits">سلالات الأرانب الميترو</h3>
+                        <p data-t="rabbitDesc">أرانب بأعمار وأجناس مختلفة، ويحدد الثمن حسب المواصفات.</p><strong
+                            data-t="rabbitPrice">من 100 إلى 350 درهم</strong><small data-t="rabbitNote">حسب العمر
+                            والجنس.</small><input class="qty" type="number" min="1" value="1"><button class="add"
+                            data-id="rabbits" data-name="سلالات الأرانب الميترو" data-price="100 إلى 350 درهم"
+                            data-t="add">أضف إلى السلة</button>
+                    </div>
+                </article>
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="https://images.unsplash.com/photo-1598965675045-45c5e72c7d05?auto=format&fit=crop&w=480&q=65"
+                        alt="فقاسات">
+                    <div><label data-t="incCat">معدات التفريخ</label>
+                        <h3 data-t="inc">الفقاسات</h3>
+                        <p data-t="incDesc">فقاسات بأحجام وأنظمة تشغيل مختلفة: نظام قروي أو نظام ألماني.</p><strong
+                            data-t="incPrice">من 2,000 إلى 10,000 درهم</strong><small data-t="incNote">حسب الحجم والنظام
+                            والمواصفات.</small><input class="qty" type="number" min="1" value="1"><button class="add"
+                            data-id="inc" data-name="الفقاسات" data-price="2,000 إلى 10,000 درهم" data-t="add">أضف إلى
+                            السلة</button>
+                    </div>
+                </article>
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=480&q=65"
+                        alt="شتلات">
+                    <div><label data-t="nursery">المشتل</label>
+                        <h3 data-t="plants">الشتلات والأشجار المثمرة</h3>
+                        <p data-t="plantsDesc">دراجون فروت، الباباي، العنب موسكا، والصبار نوع موسى، ومختلف الأشجار
+                            المثمرة.</p><strong data-t="plantsPrice">الثمن حسب النوع والحجم</strong><small
+                            data-t="plantsNote">يرجى تحديد الصنف والحجم.</small><input class="qty" type="number" min="1"
+                            value="1"><button class="add" data-id="plants" data-name="الشتلات والأشجار المثمرة"
+                            data-price="حسب النوع والحجم" data-t="add">أضف إلى السلة</button>
+                    </div>
+                </article>
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="https://images.unsplash.com/photo-1498654077810-12c21d4d6dc3?auto=format&fit=crop&w=480&q=65"
+                        alt="بيض">
+                    <div><label data-t="eggsCat">البيض</label>
+                        <h3 data-t="eggs">بيض التفقيس والاستهلاك</h3>
+                        <p data-t="eggsDesc">بيض مخصص للتفقيس أو للاستهلاك حسب النوع والتوفر.</p><strong
+                            data-t="eggsPrice">من 1.5 إلى 3 دراهم للبيضة</strong><small data-t="eggsNote">حسب النوع
+                            والكمية.</small><input class="qty" type="number" min="1" value="1"><button class="add"
+                            data-id="eggs" data-name="بيض التفقيس والاستهلاك" data-price="1.5 إلى 3 دراهم للبيضة"
+                            data-t="add">أضف إلى السلة</button>
+                    </div>
+                </article>
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="azolla-cooperative.png" alt="الأزولا نيلوتيكا - صورة التعاونية">
+                    <div><label data-t="waterCat">النباتات المائية</label>
+                        <h3 data-t="azolla">الأزولا نيلوتيكا</h3>
+                        <p data-t="azollaDesc">نبات مائي طافٍ يتم إكثاره في أحواض مائية مناسبة.</p><strong
+                            data-t="askPrice">الثمن حسب الكمية والتوفر</strong><input class="qty" type="number" min="1"
+                            value="1"><button class="add" data-id="azolla" data-name="الأزولا نيلوتيكا"
+                            data-price="حسب الكمية والتوفر" data-t="add">أضف إلى السلة</button>
+                    </div>
+                </article>
+                <article class="card"><img loading="lazy" decoding="async" width="480" height="175"
+                        src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=480&q=65"
+                        alt="نباتات مائية">
+                    <div><label data-t="waterCat">النباتات المائية</label>
+                        <h3 data-t="lemna">الليمنا وخس الماء</h3>
+                        <p data-t="lemnaDesc">نباتات طافية فوق سطح الماء، تنتج في وسط مائي ملائم.</p><strong
+                            data-t="askPrice">الثمن حسب الكمية والتوفر</strong><input class="qty" type="number" min="1"
+                            value="1"><button class="add" data-id="lemna" data-name="الليمنا وخس الماء"
+                            data-price="حسب الكمية والتوفر" data-t="add">أضف إلى السلة</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="section" id="videos">
+            <h2 data-t="videoTitle">فيديوهات تعريفية</h2>
+            <p class="intro" data-t="videoInfo">ضعوا فيديوهات التعاونية القصيرة داخل مجلد videos بالأسماء video1.mp4
+                وvideo2.mp4 وvideo3.mp4.</p>
+            <div class="videos"><video controls preload="metadata">
+                    <source src="videos/video1.mp4" type="video/mp4">
+                </video><video controls preload="metadata">
+                    <source src="videos/video2.mp4" type="video/mp4">
+                </video><video controls preload="metadata">
+                    <source src="videos/video3.mp4" type="video/mp4">
+                </video></div>
+        </section>
+        <section class="section" id="cart">
+            <div class="basket">
+                <h2 data-t="basket">🛒 سلة المشتريات</h2>
+                <div id="items">
+                    <p data-t="empty">السلة فارغة حالياً.</p>
+                </div>
+                <p class="note" data-t="priceNote">الأسعار إرشادية ويتم تأكيد الثمن النهائي والتوفر عبر التعاونية قبل
+                    إتمام الطلب.</p><button id="send" class="btn yellow" data-t="send">إرسال الطلب عبر واتساب</button>
+            </div>
+        </section>
+        <section class="section values">
+            <h2 data-t="why">لماذا تختارون تعاونية أهل وارارا؟</h2>
+            <p data-t="natural">عناية بطرق إنتاج طبيعية مع مراعاة طبيعة كل منتج ومراحل إنتاجه.</p>
+            <p data-t="direct">تواصل مباشر للاستفسار وتأكيد الطلبات.</p>
+            <p data-t="variety">منتجات متنوعة: دواجن وأرانب وشتلات ومعدات ونباتات مائية.</p>
+        </section>
+        <section class="section" id="location">
+            <h2 data-t="locTitle">موقعنا الجغرافي</h2>
+            <div class="location-card">
+                <span class="location-mark" aria-hidden="true">📍</span>
+                <div><strong data-t="brand">تعاونية أهل وارارا</strong>
+                    <p data-t="locText">بلفاع، إقليم اشتوكة آيت باها، جهة سوس ماسة، المغرب.</p>
+                    <a class="btn green" href="https://www.google.com/maps/search/?api=1&query=Belfaa%2CMorocco"
+                        target="_blank" rel="noopener" data-t="directions">الاتجاهات على الخريطة</a>
+                </div>
+            </div>
+            <iframe title="خريطة بلفاع" src="https://www.google.com/maps?q=Belfaa,Morocco&output=embed"
+                loading="lazy"></iframe>
+        </section>
+    </main>
+    <footer id="contact">
+        <h2 data-t="brand">تعاونية أهل وارارا</h2>
+        <p>0697663753 | cooperativeahlouarara2022@gmail.com</p>
+        <p><a href="tel:+212697663753">اتصل بنا</a> · <a href="https://wa.me/212697663753">واتساب</a> · <a
+                href="mailto:cooperativeahlouarara2022@gmail.com">Gmail</a> · <a
+                href="https://web.facebook.com/cooperativeahlouarara2022" target="_blank" data-t="fb">زيارة صفحة
+                التعاونية على فيسبوك</a></p><small>© 2026 Coopérative Ahl Ouarara</small>
+    </footer><a class="whatsapp" href="https://wa.me/212697663753" target="_blank" rel="noopener"
+        aria-label="WhatsApp">☏</a>
+    <details class="cart-dock" id="cartDock">
+        <summary>
+            <span>🛒 <span data-t="cart">السلة</span></span>
+            <b id="stickyCount">0</b>
+            <span id="stickyUnits">0 قطعة</span>
+        </summary>
+        <div class="cart-dock-body">
+            <div id="stickyItems" aria-live="polite"></div>
+            <a class="cart-dock-checkout" href="#cart">عرض السلة وإتمام الطلب</a>
+        </div>
+    </details>
+    <dialog id="adminAuthDialog" class="admin-dialog admin-auth-dialog" aria-labelledby="adminAuthTitle">
+        <form id="adminAuthForm">
+            <h2 id="adminAuthTitle">دخول الإدارة</h2>
+            <p>أدخل رمز الإدارة للمتابعة.</p>
+            <label for="adminPasscode">رمز الإدارة</label>
+            <input id="adminPasscode" type="password" autocomplete="current-password" required>
+            <p id="adminAuthError" class="admin-auth-error" role="alert" aria-live="polite"></p>
+            <button type="submit" class="btn green">دخول</button>
+            <button type="button" id="adminAuthCancel">إلغاء</button>
+        </form>
+    </dialog>
+    <dialog id="adminDialog" class="admin-dialog" aria-labelledby="adminTitle">
+        <div class="admin-heading">
+            <div>
+                <h2 id="adminTitle">إدارة المتجر</h2>
+                <p>التغييرات تحفظ في هذا المتصفح فقط، ولا تظهر تلقائياً للزوار أو على أجهزة أخرى. رمز هذه اللوحة حاجز
+                    بسيط؛ لا يوفر حماية حقيقية على موقع عام.</p>
+            </div>
+            <button type="button" id="adminClose" class="admin-close" aria-label="إغلاق">×</button>
+        </div>
+        <div class="admin-actions">
+            <button type="button" id="exportData">تصدير نسخة</button>
+            <label class="admin-upload">استيراد نسخة<input id="importData" type="file"
+                    accept="application/json"></label>
+            <span id="adminStatus" role="status" aria-live="polite"></span>
+        </div>
+        <nav class="admin-tabs" aria-label="أقسام الإدارة">
+            <button type="button" class="active" data-admin-tab="site">بيانات الموقع</button>
+            <button type="button" data-admin-tab="products">المنتجات</button>
+            <button type="button" data-admin-tab="videos">الفيديوهات</button>
+        </nav>
+        <form id="siteForm" class="admin-pane active" data-admin-pane="site">
+            <label>لغة النصوص
+                <select id="siteLocale">
+                    <option value="ar">العربية</option>
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                    <option value="de">Deutsch</option>
+                    <option value="es">Español</option>
+                </select>
+            </label>
+            <label>اسم التعاونية<input id="siteBrand" required></label>
+            <label>الشعار المختصر<input id="siteTagline"></label>
+            <label>عنوان الصفحة الرئيسية<input id="siteHeroTitle"></label>
+            <label>وصف الصفحة الرئيسية<textarea id="siteHeroText" rows="2"></textarea></label>
+            <label>رابط صورة الواجهة<input id="siteHeroImage" type="url" placeholder="https://..."></label>
+            <label>رفع صورة الواجهة<input id="siteHeroFile" type="file" accept="image/*"></label>
+            <label>رقم الهاتف<input id="sitePhone" type="tel"></label>
+            <label>البريد الإلكتروني<input id="siteEmail" type="email"></label>
+            <label>رابط صفحة فيسبوك<input id="siteFacebook" type="url"></label>
+            <label>وصف الموقع الجغرافي<textarea id="siteLocation" rows="2"></textarea></label>
+            <button class="btn green" type="submit">حفظ بيانات الموقع</button>
+        </form>
+        <form id="productForm" class="admin-pane" data-admin-pane="products">
+            <label>لغة بيانات المنتج
+                <select id="productLocale">
+                    <option value="ar">العربية</option>
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                    <option value="de">Deutsch</option>
+                    <option value="es">Español</option>
+                </select>
+            </label>
+            <label>المنتج
+                <select id="productSelect"></select>
+            </label>
+            <button type="button" id="newProduct">إضافة منتج</button>
+            <label>القسم<input id="productCategory" required></label>
+            <label>اسم المنتج<input id="productName" required></label>
+            <label>الوصف<textarea id="productDescription" rows="3"></textarea></label>
+            <label>السعر أو نطاق السعر<input id="productPrice"></label>
+            <label>ملاحظة السعر<input id="productNote"></label>
+            <label>رابط صورة المنتج<input id="productImage" type="url" placeholder="https://..."></label>
+            <label>رفع صورة المنتج<input id="productFile" type="file" accept="image/*"></label>
+            <label>رابط فيديو المنتج<input id="productVideo" type="url" placeholder="https://..."></label>
+            <label>رفع فيديو المنتج<input id="productVideoFile" type="file" accept="video/*"></label>
+            <div class="admin-actions"><button class="btn green" type="submit">حفظ المنتج</button><button type="button"
+                    id="deleteProduct">حذف المنتج المحدد</button></div>
+        </form>
+        <form id="videoForm" class="admin-pane" data-admin-pane="videos">
+            <div id="videoList"></div>
+            <button type="button" id="addVideo">إضافة فيديو</button>
+            <button class="btn green" type="submit">حفظ الفيديوهات</button>
+        </form>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+
+</html>
